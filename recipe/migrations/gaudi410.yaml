@@ -1,0 +1,8 @@
+__migrator:
+  build_number: 1
+  commit_message: Rebuild for gaudi 41.0
+  kind: version
+  migration_number: 1
+migrator_ts: 1790623394.6928189
+gaudi:
+- '41.0'
